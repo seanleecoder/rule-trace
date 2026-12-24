@@ -284,7 +284,10 @@ The repo includes deterministic tests for the scripts, manifests, docs, and regr
 
 ```bash
 npm test
+node skills/rule-trace/scripts/validate-rules.mjs
 ```
+
+The scripts have no dependencies, so there is no install step. The rules for changes are in [`.agents/rules/`](.agents/rules/); releases follow [`RELEASING.md`](RELEASING.md).
 
 ## Limits
 
