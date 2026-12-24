@@ -13,4 +13,4 @@ Discovery index for every rule ID. Generated from the rule headings by `generate
 | `ROOT-003` | root  | source style                  | SHOULD   | [`.agents/rules/root.md`](rules/root.md)       | Follow the existing style: ES modules, single quotes, no semicolons, and explanatory constraint com… |
 | `TEST-001` | test  | tests                         | MUST     | [`.agents/rules/testing.md`](rules/testing.md) | Add or update hermetic node:test coverage under tests/ for behavior changes, using temporary fixtur… |
 | `TEST-002` | test  | test isolation                | MUST     | [`.agents/rules/testing.md`](rules/testing.md) | Isolate test state with mkdtemp, explicit fixture roots, and CLAUDE_CONFIG_DIR or related environme… |
-| `TEST-003` | test  | CI test suite                 | SHOULD   | [`.agents/rules/testing.md`](rules/testing.md) | Keep npm test deterministic and dependency-free; agent-driven evals belong under evals/ and stay ou… |
+| `TEST-003` | test  | CI test suite                 | SHOULD   | [`.agents/rules/testing.md`](rules/testing.md) | Keep npm test deterministic and dependency-free; it never calls an agent, a model or the net… |

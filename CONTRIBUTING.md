@@ -14,10 +14,6 @@ This repo dogfoods its conventions in `.agents/rules/`; those rule files are the
 - Every behavior change gets a hermetic `node:test` test under `tests/`, using temp fixtures and isolated Claude config where needed.
 - The Stop hook must never throw or block the agent.
 
-## Tests vs evals
-
-`tests/` is deterministic and runs in CI. `evals/` drives real agents, may cost money, and never runs in CI; see `evals/README.md`.
-
 ## Style
 
 Match surrounding code: ES modules, single quotes, no semicolons, 2-space indent, and comments that explain constraints rather than narrating obvious code.

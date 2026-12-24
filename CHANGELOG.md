@@ -4,6 +4,9 @@ All notable changes to this project are documented here. This project follows [K
 
 ## [Unreleased]
 
+### Removed
+- The agent-driven evals, the compliance pilot, and old specs and design reviews. None of them was in the npm package.
+
 ## [1.4.0] - 2026-07-14
 
 ### Changed

@@ -164,13 +164,12 @@ test('README embeds the dashboard screenshot', () => {
 })
 
 
-test('trace labels and fenced tag stay in lockstep across parser, docs, template, and grader', () => {
+test('trace labels and fenced tag stay in lockstep across parser, docs, and template', () => {
   const rels = [
     'skills/rule-trace/scripts/lib/rules.mjs',
     'skills/rule-trace/references/convention.md',
     'skills/rule-trace/templates/rule-trace.md.tmpl',
     '.agents/rule-trace.md',
-    'evals/grade.mjs',
   ]
   for (const rel of rels) {
     const text = fs.readFileSync(path.join(repoRoot, rel), 'utf8')

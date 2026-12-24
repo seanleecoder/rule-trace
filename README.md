@@ -278,25 +278,13 @@ node <skill>/scripts/scaffold-wiring.mjs --root <repo> --ci none
 
 With no selector flags, `--all` is assumed. Selective flags do only what they say: `--hook` does not create CI, and `--gitignore` does not create a hook.
 
-## Tests And Evals
+## Tests
 
 The repo includes deterministic tests for the scripts, manifests, docs, and regression cases:
 
 ```bash
 npm test
 ```
-
-Behavioral evals exercise the agent-driven `migrate` mode on fixture repos:
-
-```bash
-node evals/run.mjs
-node evals/run.mjs --exec --fixtures single-claude-md,oss
-node evals/run.mjs --exec --agent codex --fixtures single-claude-md,oss
-node evals/run.mjs --exec --agent codex --codex-sandbox danger-full-access --fixtures single-claude-md
-node evals/run.mjs --grade-only
-```
-
-The runner prints the source fixture and generated arm directories after each round so you can inspect or diff before/after outputs. See [`evals/README.md`](evals/README.md) for the eval workflow and `fetch-oss.mjs` for adding a real public-repo fixture.
 
 ## Limits
 

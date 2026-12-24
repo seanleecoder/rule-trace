@@ -42,5 +42,5 @@ The retroactive tags and GitHub releases were created on 2026-07-13:
 
 For v1.3.0 on 2026-07-13, `npm test` passed (72/72), `npm pack --dry-run` contained the intended 33 publishable files, `npm view rule-trace version` returned `1.3.0`, and `npx rule-trace@1 validate --root <migrated repo>` passed from a clean temporary directory.
 
-- The tarball intentionally excludes `tests/`, `evals/`, `specs/`, `docs/`, and `.github/`.
+- The tarball intentionally excludes `tests/`, `docs/`, and `.github/`.
 - The publishable surface includes the CLI, skill, templates, plugin metadata, hooks, README, and license.
