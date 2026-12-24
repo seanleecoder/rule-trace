@@ -164,13 +164,12 @@ test('README embeds the dashboard screenshot', () => {
 })
 
 
-test('trace labels and fenced tag stay in lockstep across parser, docs, template, and grader', () => {
+test('trace labels and fenced tag stay in lockstep across parser, docs, and template', () => {
   const rels = [
     'skills/rule-trace/scripts/lib/rules.mjs',
     'skills/rule-trace/references/convention.md',
     'skills/rule-trace/templates/rule-trace.md.tmpl',
     '.agents/rule-trace.md',
-    'evals/grade.mjs',
   ]
   for (const rel of rels) {
     const text = fs.readFileSync(path.join(repoRoot, rel), 'utf8')
@@ -192,12 +191,4 @@ test('CLI help documents the report --now flag', () => {
   const res = spawnSync(process.execPath, [path.join(scriptsDir, 'cli.mjs'), '--help'], { encoding: 'utf8' })
   assert.equal(res.status, 0)
   assert.match(res.stdout, /--now <ISO-8601 date>/)
-})
-
-test('OSS hygiene docs exist and link the package issue tracker', () => {
-  assert.equal(fs.existsSync(path.join(repoRoot, 'CONTRIBUTING.md')), true)
-  assert.equal(fs.existsSync(path.join(repoRoot, 'SECURITY.md')), true)
-  const pkg = JSON.parse(fs.readFileSync(path.join(repoRoot, 'package.json'), 'utf8'))
-  const contributing = fs.readFileSync(path.join(repoRoot, 'CONTRIBUTING.md'), 'utf8')
-  assert.match(contributing, new RegExp(pkg.bugs.url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))
 })

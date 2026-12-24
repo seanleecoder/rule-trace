@@ -30,17 +30,7 @@ Maintainers run the credentialed publishing and tag-push steps. The repository t
    The `prepublishOnly` script runs the full Node test suite before publishing.
 7. Create the GitHub release from tag `vX.Y.Z`; use the matching `CHANGELOG.md` section as the release body.
 
-## Release history
+## What the package contains
 
-The retroactive tags and GitHub releases were created on 2026-07-13:
-
-- `v1.1.0` on `b5aab7c` (`chore: release rule-trace 1.1.0`).
-- `v1.2.0` on `4969769` (`feat: add Codex-backed eval support`), the commit where `git log -S "\"version\": \"1.2.0\""` shows the version changed to `1.2.0`.
-- `v1.3.0` on `6aa32bb` (`chore: release rule-trace 1.3.0`); `rule-trace@1.3.0` was published to npm.
-
-## Latest release verification
-
-For v1.3.0 on 2026-07-13, `npm test` passed (72/72), `npm pack --dry-run` contained the intended 33 publishable files, `npm view rule-trace version` returned `1.3.0`, and `npx rule-trace@1 validate --root <migrated repo>` passed from a clean temporary directory.
-
-- The tarball intentionally excludes `tests/`, `evals/`, `specs/`, `docs/`, and `.github/`.
+- The tarball intentionally excludes `tests/`, `docs/`, and `.github/`.
 - The publishable surface includes the CLI, skill, templates, plugin metadata, hooks, README, and license.

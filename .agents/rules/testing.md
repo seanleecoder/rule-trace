@@ -17,6 +17,6 @@
 ## TEST-003
 
 - Scope: CI test suite
-- Applies when: adding tests, evals, or fixtures that might be nondeterministic or agent-driven
+- Applies when: adding tests or fixtures that might be nondeterministic or agent-driven
 - Severity: SHOULD
-- Rule: Keep `npm test` deterministic and dependency-free; agent-driven evals belong under `evals/` and stay out of the default test command.
+- Rule: Keep `npm test` deterministic and dependency-free; it never calls an agent, a model or the network.
